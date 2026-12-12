@@ -1,0 +1,7 @@
+# Runtime and local files
+membership_log.txt
+__pycache__/
+*.pyc
+.idea/
+.venv/
+venv/
